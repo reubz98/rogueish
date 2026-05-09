@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://bw8vkt7670i7"]
+
+[ext_resource type="Texture2D" uid="uid://dkb8bwurmyvy2" path="res://donut.png" id="1_4flbx"]
+[ext_resource type="Script" uid="uid://w2wbtfav0gpp" path="res://Player.cs" id="1_onrkg"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_onrkg"]
+radius = 17.0
+
+[node name="Player" type="Area2D" unique_id=407828291]
+position = Vector2(324, 141)
+script = ExtResource("1_onrkg")
+Speed = 100
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1059929293]
+texture = ExtResource("1_4flbx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1310212424]
+shape = SubResource("CircleShape2D_onrkg")
+
+[connection signal="body_entered" from="." to="." method="OnBodyEntered"]

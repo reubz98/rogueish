@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://c71ri0wsuxvgb"]
+
+[node name="HUD" type="CanvasLayer" unique_id=1875601457]
+
+[node name="Label" type="Label" parent="." unique_id=1258285190]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="Label2" type="Label" parent="." unique_id=2075056608]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="Button" type="Button" parent="." unique_id=665299506]
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="Timer" type="Timer" parent="." unique_id=1984328865]
